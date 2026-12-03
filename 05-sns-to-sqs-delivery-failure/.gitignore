@@ -1,0 +1,17 @@
+evidence/
+lab05-resources.env
+
+# Generated account-specific policies
+correct-queue-policy.json
+faulty-queue-policy.json
+queue-attributes.json
+
+# Sensitive and temporary files
+.env
+.env.*
+*.log
+*.pem
+*.key
+
+__pycache__/
+*.pyc
