@@ -1,0 +1,16 @@
+evidence/
+lab04-resources.env
+
+# Generated account-specific policies
+faulty-topic-policy.json
+sqs-queue-policy.json
+queue-attributes.json
+
+.env
+.env.*
+*.log
+*.pem
+*.key
+
+__pycache__/
+*.pyc
