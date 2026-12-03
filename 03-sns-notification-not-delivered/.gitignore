@@ -1,0 +1,12 @@
+evidence/
+lab03-resources.env
+
+# Generated policies and account-specific files
+sqs-queue-policy.json
+queue-attributes.json
+
+.env
+.env.*
+*.log
+*.pem
+*.key
