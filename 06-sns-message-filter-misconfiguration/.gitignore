@@ -1,0 +1,18 @@
+evidence/
+lab06-resources.env
+
+# Generated configuration
+sqs-queue-policy.json
+queue-attributes.json
+correct-filter-policy.json
+faulty-filter-policy.json
+
+# Environment and sensitive files
+.env
+.env.*
+*.log
+*.pem
+*.key
+
+__pycache__/
+*.pyc
