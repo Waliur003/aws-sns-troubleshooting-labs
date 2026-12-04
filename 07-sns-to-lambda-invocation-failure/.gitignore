@@ -1,0 +1,13 @@
+evidence/
+lab07-resources.env
+trust-policy.json
+lambda-function.zip
+
+.env
+.env.*
+*.log
+*.pem
+*.key
+
+__pycache__/
+*.pyc
