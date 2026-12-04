@@ -1,0 +1,16 @@
+evidence/
+lab08-resources.env
+
+# Generated account-specific AWS policies
+sqs-policy-correct.json
+sqs-policy-faulty.json
+queue-attributes.json
+feedback-role-policy.json
+
+# Environment files
+.env
+.env.*
+
+*.log
+*.pem
+*.key
